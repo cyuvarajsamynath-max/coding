@@ -1,0 +1,7 @@
+Get-Clipboard : A positional parameter cannot be found that accepts argument 'leetcode'.
+At line:1 char:1
++ Get-Clipboard leetcode reverse polish notation-medium.cpp
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Get-Clipboard], ParameterBindingException
+    + FullyQualifiedErrorId : PositionalParameterNotFound,Microsoft.PowerShell.Commands.GetClipboardCommand
+ 
